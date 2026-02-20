@@ -1,0 +1,1 @@
+Why I made this: Was getting annoyed by continuous fake recovery calls. Made this quick script to filter out numbers starting with some specific num like 1600/1800,1000,1700 and specific spam keywords.
